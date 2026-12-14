@@ -24,6 +24,4 @@ Outcome:
     - One displaying information with cleaned data, such as average unit price for street, # of listings per agent, slicer which can filter results for a given keyword (ex: houses with "garden2 in the description only), and much more;
     -  Another displaying metric results of machine learning algorithms depending on the preprocessing procedures used (ex: different scalers) 
 
-
-
-A consistent card per project. Include the problem, data source, architecture diagram, stack, outcome and links to the code.
+Code:
