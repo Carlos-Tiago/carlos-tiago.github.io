@@ -27,9 +27,9 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - [One](images/home_liverpool/dashboardoriginal_data.PNG) displaying information with cleaned data, such as average unit price for street, # of listings per agent, slicer which can filter results for a given keyword (ex: houses with "garden2 in the description only), and much more;
     - [Another](images/home_liverpool/dashboardoriginal_data.PNG) displaying metric results of machine learning algorithms depending on the preprocessing procedures used (ex: different scalers) 
 
-**Code:** [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/code)
+**Code:** [link](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/code)
 
-**Report:** [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/report)
+**Report:** [link](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/report)
 
 ---
 
@@ -52,6 +52,6 @@ Data source: Zoopla (after checking their robots.txt at the time)
   - Extended the analysis to a [multivariate time-series on EU ETFs representing countries](images/finance/multiivariate_time_series_analysis_eu.PNG) as well as a [worldwide one by region](images/finance/multiivariate_time_series_analysis_world_regions.PNG). The time-frames "month/year" and "month" only were available to see both a continuous progression and a month-dependent behaviour
   - Explored not just what was shown in the plots, but also the reasons connected with what was being seen (ex: price fall period coinciding with Ukraine being invaded) 
 
-**Code:** [(link)](https://github.com/Carlos-Tiago/MyDS_Finance_project/tree/main/code)
+**Code:** [link](https://github.com/Carlos-Tiago/MyDS_Finance_project/tree/main/code)
 
 ---
