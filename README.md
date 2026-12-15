@@ -30,3 +30,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
 **Report:** [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/report)
 
 ---
+
+## Finance
+
+**The idea:** Having a project where financial data (in this case ETFs) is used. Additionally, this project showcases data acquired via API requests, local storing for persistence, dataframe integration (ex: countries are merged to represent a region), data cleaning and feature transformation, and lastly univariate and multivariate time-series analysis.
