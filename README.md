@@ -26,6 +26,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - [Another](images/home_liverpool/dashboardoriginal_data.PNG) displaying metric results of machine learning algorithms depending on the preprocessing procedures used (ex: different scalers) 
 
 **Code:** [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/code)
-**Report:`` [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/report)
+
+**Report:** [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/report)
 
 ---
