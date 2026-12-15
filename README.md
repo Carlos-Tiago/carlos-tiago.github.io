@@ -10,9 +10,11 @@ Data source: Zoopla (after checking their robots.txt at the time)
 **Tech Stack:**
   - JupyterLab (IDE)
   - Python
-    - BeautifulSoup (web scraping),
+    - BeautifulSoup (web scraping)
+    - pandas (data manipulation)
     - psycopg2 (PostgreSQL library)
     - Scikit-learning (machine learning models)
+    - matplotlib (data visualization library)
   - PgAdmin4 (database),
   - Power BI (dashboards))
   - Git(Hub) (repository)
@@ -33,4 +35,12 @@ Data source: Zoopla (after checking their robots.txt at the time)
 
 ## Finance
 
-**The idea:** Having a project where financial data (in this case ETFs) is used. Additionally, this project showcases data acquired via API requests, local storing for persistence, dataframe integration (ex: countries are merged to represent a region), data cleaning and feature transformation, and lastly univariate and multivariate time-series analysis.
+**The idea:** Having a project where financial data (in this case ETFs) is used. Additionally, this project showcases data acquired via (JSON) API requests, local storing for persistence, dataframe integration (ex: countries are merged to represent a region), data cleaning and feature transformation, and lastly univariate and multivariate time-series analysis.
+
+**Tech Stack:**
+  - JupyterLab (IDE)
+  - Python
+    - json (API requests)
+    - pandas (data manipulation)
+    - matplotlib (data visualization)  
+  - Git(Hub) (repository)
