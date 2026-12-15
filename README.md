@@ -1,12 +1,13 @@
 # carlos-tiago.github.io
 
+## Liverpool homes
 
-The idea: Which price should a house with certain characteristics and location have? Is this over under/overvalued? This property does not list the number of bedrooms... what is it likely to be?............. What if we could know?
+**The idea:** Which price should a house with certain characteristics and location have? Is this over under/overvalued? This property does not list the number of bedrooms... what is it likely to be?............. What if we could know?
 Data source: Zoopla (after checking their robots.txt at the time)
 
-[Architecture diagram:](images/homes_liverpool/diagram_technologies_used_software_integration.png)
+[**Architecture diagram**](images/homes_liverpool/diagram_technologies_used_software_integration.png)
 
-Tech Stack:
+**Tech Stack:**
   - JupyterLab (IDE)
   - Python
     - BeautifulSoup (web scraping),
@@ -17,11 +18,14 @@ Tech Stack:
   - Git(Hub) (repository)
   - LaTeX (report)
 
-Outcome: 
+**Outcome:** 
   - Automated data collection and database ready to receive new data as it is fetched
   - [2 regression algorithms](images/homes_liverpool/regression_results.PNG) and [2 classification algorithms](images/homes_liverpool/classification_results.PNG) able to reach around 90% accuracy
   - 2 Power BI dashboards -
     - [One](images/home_liverpool/dashboardoriginal_data.PNG) displaying information with cleaned data, such as average unit price for street, # of listings per agent, slicer which can filter results for a given keyword (ex: houses with "garden2 in the description only), and much more;
     - [Another](images/home_liverpool/dashboardoriginal_data.PNG) displaying metric results of machine learning algorithms depending on the preprocessing procedures used (ex: different scalers) 
 
-Code:
+**Code:** [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/code)
+**Report:`` [(link)](https://github.com/Carlos-Tiago/MyDSProj_homes_liverpool/tree/main/report)
+
+---
