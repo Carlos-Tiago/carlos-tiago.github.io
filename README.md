@@ -44,3 +44,10 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - pandas (data manipulation)
     - matplotlib (data visualization)  
   - Git(Hub) (repository)
+
+**Outcome:**
+  - Automated data collection from a JSON API related to ETF data. Care to include data from the same investment firm for a fairer analysis between ETFs)
+  - Cleaned and integrated data alongside feature creations (ex: decoupling dates for easier manipulation)
+  - Enabled with coded a univariate time-series (easily customizable to show different ETFs)
+  - Extended the analysis to a multivariate time-series on EU ETFs representing countries as well as worldwide analysis by region
+  - Explored not just what was shown in the plots, but also the reasons connected with what was being seen (ex: price fall period coinciding with Ukraine being invaded) 
