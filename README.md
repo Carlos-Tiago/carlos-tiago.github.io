@@ -19,9 +19,9 @@ Tech Stack:
 
 Outcome: 
   - Automated data collection and database ready to receive new data as it is fetched
-  - 2 regression algorithms and 2 classification algorithms able to reach around90% accuracy
+  - [2 regression algorithms](images/homes_liverpool/regression_results.png) and [2 classification algorithms](images/homes_liverpool/classification_results.png) able to reach around 90% accuracy
   - 2 Power BI dashboards -
-    - One displaying information with cleaned data, such as average unit price for street, # of listings per agent, slicer which can filter results for a given keyword (ex: houses with "garden2 in the description only), and much more;
-    -  Another displaying metric results of machine learning algorithms depending on the preprocessing procedures used (ex: different scalers) 
+    - [One](images/home_liverpool/dashboardoriginal_data.png) displaying information with cleaned data, such as average unit price for street, # of listings per agent, slicer which can filter results for a given keyword (ex: houses with "garden2 in the description only), and much more;
+    - [Another](images/home_liverpool/dashboardoriginal_data.png) displaying metric results of machine learning algorithms depending on the preprocessing procedures used (ex: different scalers) 
 
 Code:
