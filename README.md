@@ -58,4 +58,13 @@ Data source: Zoopla (after checking their robots.txt at the time)
 
 ## Atmospheric Microwave Propagation
 
-**The idea:** Develop a project in an area of personal interest (Solar energy) related to electromagnetic waves, in order to support an application.
+**The idea:** Develop a project in an area of personal interest (Solar energy) related to electromagnetic waves and <ins>geospatial</ins> data, in order to support an application.
+
+**Tech Stack:**
+  - JupyterLab (IDE)
+  - Python
+    - xarray (library to open a data file in NetCDF format)
+    - pandas (data manipulation)
+    - scikit-learn (machine learning)
+    - matplotlib (data visualization)  
+  - Git(Hub) (repository)
