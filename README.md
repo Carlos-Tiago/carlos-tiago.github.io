@@ -1,6 +1,6 @@
 # carlos-tiago.github.io
 
-## Liverpool homes
+## Liverpool homes 
 
 **The idea:** Which price should a house with certain characteristics and location have? Is this over under/overvalued? This property does not list the number of bedrooms... what is it likely to be?............. What if we could know?
 Data source: Zoopla (after checking their robots.txt at the time)
@@ -55,3 +55,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
 **Code:** [link](https://github.com/Carlos-Tiago/MyDS_Finance_project/tree/main/code)
 
 ---
+
+## Atmospheric Microwave Propagation
+
+**The idea:** Develop a project in an area of personal interest (Solar energy) related to electromagnetic waves, in order to support an application.
