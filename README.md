@@ -13,7 +13,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - BeautifulSoup (web scraping)
     - pandas (data manipulation)
     - psycopg2 (PostgreSQL library)
-    - Scikit-learning (machine learning models)
+    - scikit-learn (machine learning models)
     - matplotlib (data visualization library)
   - PgAdmin4 (database),
   - Power BI (dashboards))
