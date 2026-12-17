@@ -74,17 +74,17 @@ Data source: Zoopla (after checking their robots.txt at the time)
   **Outcomes:**
   
   Correlation analysis 
-    - Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
-      - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
-    - Assessed how the transmission rate of the wave signals varies according to the frequency of the telescopes' receiver.
-      - Value: enabling the choice of the frequency which will more likely ensure a stronger wave signal capture.
-      - Extra: Also noticed an absorption dip  at 22 GHz, coinciding with the water vapour radiation absorption line (and thus hinting at it absorbing solar radiation).
-    - Used airmass data to investigate how a telescope's elevation angle impacts the reception of the electromagnetic waves.
-      - Value: the results exposed the more forgiving measurement angle range
+  - Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
+    - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
+  - Assessed how the transmission rate of the wave signals varies according to the frequency of the telescopes' receiver.
+    - Value: enabling the choice of the frequency which will more likely ensure a stronger wave signal capture.
+    - Extra: Also noticed an absorption dip  at 22 GHz, coinciding with the water vapour radiation absorption line (and thus hinting at it absorbing solar radiation).
+  - Used airmass data to investigate how a telescope's elevation angle impacts the reception of the electromagnetic waves.
+    - Value: the results exposed the more forgiving measurement angle range
 
   Threshold analysis (´data manipulation)  
-      - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
-        - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
+    - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
+      - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
 
 
   **Code:** [link](https://github.com/Carlos-Tiago/MyDS_AtmosphericMicrowavePropagation_project/tree/main/code)
