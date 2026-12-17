@@ -20,7 +20,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
   - Git(Hub) (repository)
   - LaTeX (report)
 
-**Outcome:** 
+**Outcomes:** 
   - Automated data collection and database ready to receive new data as it is fetched
   - [2 regression algorithms](images/homes_liverpool/regression_results.PNG) and [2 classification algorithms](images/homes_liverpool/classification_results.PNG) able to reach around 90% accuracy
   - 2 Power BI dashboards -
@@ -45,7 +45,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - matplotlib (data visualization)  
   - Git(Hub) (repository)
 
-**Outcome:**
+**Outcomes:**
   - Automated data collection from a JSON API related to ETF data. Care to include data from the same investment firm for a fairer analysis between ETFs)
   - Cleaned and integrated data alongside feature creations (ex: decoupling dates for easier manipulation)
   - Displayed with code a [univariate time-series](images/finance/univariate_time_series_analysis.PNG) (easily customizable to show different ETFs)
@@ -68,5 +68,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - scikit-learn (machine learning model + perf. metric)
     - matplotlib (data visualization)  
   - Git(Hub) (repository)
+
+  **Outcomes:**
 
   **Code:** [link](https://github.com/Carlos-Tiago/MyDS_AtmosphericMicrowavePropagation_project/tree/main/code)
