@@ -74,24 +74,24 @@ Data source: Zoopla (after checking their robots.txt at the time)
   **Outcomes:**
   
   Correlation analysis 
-  - Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
+  - Examined the [relationship between the abundance of water vapour and the Zenith Wet Delay](images/atmospheric_microwave_propagation/correlation_WVP_ZWD.png).
     - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
-  - Assessed how the transmission rate of the wave signals varies according to the frequency of the telescopes' receiver.
+  - Assessed [how the transmission rate of the wave signals varies according to the frequency of the telescopes' receiver](images/atmospheric_microwave_propagation/correlation_transmissionrate_frequency.png).
     - Value: enabling the choice of the frequency which will more likely ensure a stronger wave signal capture.
     - Extra: Also noticed an absorption dip  at 22 GHz, coinciding with the water vapour radiation absorption line (and thus hinting at it absorbing solar radiation).
-  - Used airmass data to investigate how a telescope's elevation angle impacts the reception of the electromagnetic waves.
+  - Used airmass data to investigate [how a telescope's elevation angle impacts the reception of the electromagnetic waves](images/atmospheric_microwave_propagation/correlation_TR_SEA.png).
     - Value: the results exposed the more forgiving measurement angle range
 
   Threshold analysis (´data manipulation)  
-  - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
+  - Computed wave signal attenuations from the values of a feature and checked [which thresholds would meet the 50, 90, 95 and 99 percentiles](images/atmospheric_microwave_propagation/correlation_attenuationaccounted4_AP.png).
     - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
    
   Correlation analysis (2) 
-  - Used a heatmap to get an indication on how ground pressure, temperature and relative humidity correlate to wave signal transmission rates
+  - Used a heatmap to get an indication on [how ground pressure, temperature and relative humidity correlate to wave signal transmission rates](images/atmospheric_microwave_propagation/correlation_P_T_RH__TR.png)
     - Value: This could allow for an initial educated guess on whether the target variable has any strong predictors.
 
   Regression Analysis (machine learning)
-  - Implemented a Random Forest model to study whether ground pressure, temperature and relative humidity could be used together to forecast wave signal transmission rates. An accuracy (1 - MAPE) of ~96% points towards a strong possibility,
+  - Implemented a Random Forest model to study whether ground pressure, temperature and relative humidity could be used together to forecast wave signal transmission rates. [An accuracy (1 - MAPE) of ~96%](images/atmospheric_microwave_propagation/regression_result_rf.PNG) points towards a strong possibility.
     - Value: This result encourages the measurement of these variables to maximise signal strength while also avoiding costly retries. It also shows that despite the heatmap showin there is no particularly strong predictor, that does not necessarily imply the target variable can't be predicted with high certainty.
 
 
