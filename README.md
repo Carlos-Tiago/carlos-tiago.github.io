@@ -73,7 +73,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
 
   **Outcomes:**
   
-  Correlation analysis: 
+  Correlation analysis 
     - Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
       - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
     - Assessed how the transmission rate of the wave signals varies according to the frequency of the telescopes' receiver.
@@ -82,7 +82,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - Used airmass data to investigate how a telescope's elevation angle impacts the reception of the electromagnetic waves.
       - Value: the results exposed the more forgiving measurement angle range
 
-  Threshold analysis (´data manipulation):  
+  Threshold analysis (´data manipulation)  
       - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
         - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
 
