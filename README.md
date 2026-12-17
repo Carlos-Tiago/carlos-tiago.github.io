@@ -60,6 +60,8 @@ Data source: Zoopla (after checking their robots.txt at the time)
 
 **The idea:** Develop a project in an area of personal interest (Solar energy) related to electromagnetic waves and <ins>geospatial</ins> data, in order to support an application.
 
+**Data:** real-world meteorological observations taken at the Onsala Space Observatory and physically simulated propagation measurements derived from that data
+
 **Tech Stack:**
   - JupyterLab (IDE)
   - Python
@@ -70,5 +72,7 @@ Data source: Zoopla (after checking their robots.txt at the time)
   - Git(Hub) (repository)
 
   **Outcomes:**
+  - Correlation analysis: Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
+    - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
 
   **Code:** [link](https://github.com/Carlos-Tiago/MyDS_AtmosphericMicrowavePropagation_project/tree/main/code)
