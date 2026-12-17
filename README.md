@@ -72,7 +72,15 @@ Data source: Zoopla (after checking their robots.txt at the time)
   - Git(Hub) (repository)
 
   **Outcomes:**
-  - Correlation analysis: Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
-    - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
+  Correlation analysis: 
+    - Examined the relationship between the abundance of water vapour and the Zenith Wet Delay.
+      - Value: The direct proportionality cements the premise that water vapour in the atmosphere is tied to signal delays
+    - Assessed how the transmission rate of the wave signals varies according to the frequency of the telescopes' receiver.
+      - Value: enabling the choice of the frequency which will more likely ensure a stronger wave signal capture.
+      - Extra: Also noticed an absorption dip  at 22 GHz, coinciding with the water vapour radiation absorption line (and thus hinting at it absorbing solar radiation).
+    - Used airmass data to investigate how a telescope's elevation angle impacts the reception of the electromagnetic waves.
+      - Value: the results exposed the more forgiving measurement angle range
+
+      
 
   **Code:** [link](https://github.com/Carlos-Tiago/MyDS_AtmosphericMicrowavePropagation_project/tree/main/code)
