@@ -65,6 +65,8 @@ Data source: Zoopla (after checking their robots.txt at the time)
   - Python
     - xarray (library to open a data file in NetCDF format)
     - pandas (data manipulation)
-    - scikit-learn (machine learning)
+    - scikit-learn (machine learning model + perf. metric)
     - matplotlib (data visualization)  
   - Git(Hub) (repository)
+
+  **Code:** [link](https://github.com/Carlos-Tiago/MyDS_AtmosphericMicrowavePropagation_project/tree/main/code)
