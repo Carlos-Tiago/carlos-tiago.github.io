@@ -85,10 +85,14 @@ Data source: Zoopla (after checking their robots.txt at the time)
   Threshold analysis (´data manipulation)  
   - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
     - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
+   
+  Correlation analysis (2) 
+  - Used a heatmap to get an indication on how ground pressure, temperature and relative humidity correlate to wave signal transmission rates
+    - Value: This could allow for an initial educated guess on whether the target variable has any strong predictors.
 
   Regression Analysis (machine learning)
   - Implemented a Random Forest model to study whether ground pressure, temperature and relative humidity could be used together to forecast wave signal transmission rates. An accuracy (1 - MAPE) of ~96% points towards a strong possibility,
-    - Value: This result encourages the measurement of these variables to maximise signal strength while also avoiding costly retries
+    - Value: This result encourages the measurement of these variables to maximise signal strength while also avoiding costly retries. It also shows that despite the heatmap showin there is no particularly strong predictor, that does not necessarily imply the target variable can't be predicted with high certainty.
 
 
   **Code:** [link](https://github.com/Carlos-Tiago/MyDS_AtmosphericMicrowavePropagation_project/tree/main/code)
