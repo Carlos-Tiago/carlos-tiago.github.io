@@ -83,8 +83,8 @@ Data source: Zoopla (after checking their robots.txt at the time)
     - Value: the results exposed the more forgiving measurement angle range
 
   Threshold analysis (´data manipulation)  
-    - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
-      - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
+  - Computed wave signal attenuations from the values of a feature and checked which thresholds would meet the 50, 90, 95 and 99 percentiles.
+    - Value: This information allows a receiver's design to know, for a given frequency, how much sensitivity to include based on attenuation values, in order to ensure X% (e.g., 95%) of the measurements would be successfully received
 
   Regression Analysis (machine learning)
   - Implemented a Random Forest model to study whether ground pressure, temperature and relative humidity could be used together to forecast wave signal transmission rates. An accuracy (1 - MAPE) of ~96% points towards a strong possibility,
